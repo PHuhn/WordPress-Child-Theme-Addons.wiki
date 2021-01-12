@@ -1,0 +1,167 @@
+# Demonstration
+
+To demonstrate the animation, create a page and paste the following HTML blocks.
+
+```
+<!-- wp:heading {"textAlign":"center"} -->
+<h2 class="has-text-align-center">Fade always</h2>
+<!-- /wp:heading -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-on-scroll gc-fade-in"} -->
+<p class="has-text-align-center gc-show-on-scroll gc-fade-in"><strong>Fade in</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-on-scroll gc-fade-up"} -->
+<p class="has-text-align-center gc-show-on-scroll gc-fade-up"><strong>Fade up</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-on-scroll gc-fade-down"} -->
+<p class="has-text-align-center gc-show-on-scroll gc-fade-down"><strong>Fade down</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-on-scroll gc-fade-right"} -->
+<p class="has-text-align-center gc-show-on-scroll gc-fade-right"><strong>Fade right</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-on-scroll gc-fade-left"} -->
+<p class="has-text-align-center gc-show-on-scroll gc-fade-left"><strong>Fade left</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"className":"gc-show-on-scroll gc-fade-right"} -->
+<p class="gc-show-on-scroll gc-fade-right"><i class="fa fa-5x fa-pencil"></i></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center","level":5,"className":"gc-show-on-scroll gc-fade-left"} -->
+<h5 class="has-text-align-center gc-show-on-scroll gc-fade-left">Fade left</h5>
+<!-- /wp:heading --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:heading {"textAlign":"center"} -->
+<h2 class="has-text-align-center">Fade Once</h2>
+<!-- /wp:heading -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-once-on-scroll gc-fade-in"} -->
+<p class="has-text-align-center gc-show-once-on-scroll gc-fade-in"><strong>Fade in</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-once-on-scroll gc-fade-up"} -->
+<p class="has-text-align-center gc-show-once-on-scroll gc-fade-up"><strong>Fade up</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-once-on-scroll gc-fade-down"} -->
+<p class="has-text-align-center gc-show-once-on-scroll gc-fade-down"><strong>Fade down</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-once-on-scroll gc-fade-right"} -->
+<p class="has-text-align-center gc-show-once-on-scroll gc-fade-right"><strong>Fade right</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:paragraph {"align":"center","className":"gc-show-once-on-scroll gc-fade-left"} -->
+<p class="has-text-align-center gc-show-once-on-scroll gc-fade-left"><strong>Fade left</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:spacer -->
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:heading {"textAlign":"center"} -->
+<h2 class="has-text-align-center">Counter</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center","level":3,"textColor":"secondary"} -->
+<h3 class="has-text-align-center has-secondary-color has-text-color">Cups of Coffee</h3>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[gc_counter id="cups-1" start="1000" end="2000" inc="50" interval="80"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"textAlign":"center","level":3,"textColor":"secondary"} -->
+<h3 class="has-text-align-center has-secondary-color has-text-color">Mugs of Hot Chocolate</h3>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[gc_counter id="mugs-2" start="100" end="200" inc="5" interval="100"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:spacer {"height":50} -->
+<div style="height:50px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:heading {"textAlign":"center"} -->
+<h2 class="has-text-align-center">Year</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"align":"right"} -->
+<p class="has-text-align-right">The current year is:</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:shortcode -->
+[gc_year]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+```
