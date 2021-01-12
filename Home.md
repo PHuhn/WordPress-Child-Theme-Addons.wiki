@@ -12,4 +12,4 @@ Installation
 
 Documentation
 
-Demonstration
+[Demonstration](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Demonstration)
