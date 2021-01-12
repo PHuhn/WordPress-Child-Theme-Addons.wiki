@@ -8,8 +8,8 @@ The addons are as follows:
 - gc_counter animation (shortcode, js and CSS)
 - gc_year (shortcode)
 
-Installation
+## [Installation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Installation)
 
-Documentation
+## [Documentation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Documentation)
 
-[Demonstration Setup](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Demonstration)
+## [Demonstration Setup](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Demonstration)
