@@ -77,10 +77,22 @@ body.fall   > div.header-footer-group { background-color: orangered; }
 
 ## gc-fade animation
 
-gc-fade animation is a combination of Javascript and CSS.
+gc-fade animation is a combination of JavaScript and CSS.
+
+This has two CSS classes that defines how often animation occurs as the content come into view as follows:
+- **gc-show-on-scroll** (every time the content comes into view)
+- **gc-show-once-on-scroll** (only one time when the content comes into view)
+
+This has five CSS classes that animate the content as follows:
+- **gc-fade-in** (fade into view)
+- **gc-fade-up** (fade from below and transition up into position)
+- **gc-fade-down** (fade from above and transition down into position)
+- **gc-fade-right** (fade from left and transition right into position)
+- **gc-fade-left** (fade from right and transition left into position)
+
+The up/down/right/left transitions also fade-into view.
 
 Each usage requires adding two CSS classes to the block:
-
 - gc-show-on-scroll gc-fade-in
 - gc-show-on-scroll gc-fade-up
 - gc-show-on-scroll gc-fade-down
@@ -94,7 +106,7 @@ Each usage requires adding two CSS classes to the block:
 
 ## gc_counter animation
 
-gc_counter animation is combination of PHP (shortcode), Javascript and CSS.
+gc_counter animation is combination of PHP (shortcode), Javascript and CSS.  The gc_counter shortcode only creates the spinning counter.  The gc_counter shortcode does not involve the database.
 
 The following is an example of the shortcode:
 
@@ -103,9 +115,15 @@ The following is an example of the shortcode:
 The arguments are as follows:
 - id    (not require) will assign a div id
 - start (defaults to 0) is the starting counter value
-- end   (defaults to 100) is the endding counter value
-- inc   (defaults to 5, not less than 1) is the increamental value of the counter
-- interval  (defaults to 100) is the number of milliseconds between increaments
+- end   (defaults to 100) is the ending counter value
+- inc   (defaults to 5, not less than 1) is the incremental value of the counter
+- interval  (defaults to 100) is the number of milliseconds between increments
+
+The above example of shortcode is rendered as follows:
+
+`<div class="gc-counter" id="cups-1" data-start="1000" data-end="2000" data-inc="50" data-interval="80">2000</div>`
+
+As the div comes into view, the data attribute are read and then recursively calls the JavaScript setTimeout function.  The gc_counter shortcode will fail if **start** is greater than **end**, **inc** less than 1, **int** less than 10 or **int** greater than 999 (interval less than 100th of a second or one second and larger than a second).
 
 ## gc_year
 
