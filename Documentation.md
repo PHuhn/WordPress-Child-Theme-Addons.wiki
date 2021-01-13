@@ -28,6 +28,53 @@ The above will render as follows:
 
 `<body class="page-template-default page page-id-667 ... winter ...">`
 
+The following is an example setting seasonal CSS:
+
+```
+/*
+**	Seasonal colors
+**	body class need to have season applied.
+*/
+body.winter { background-color: white; }
+body.spring { background-color: #ffffe6; /* yellowish */ }
+body.summer { background-color: #ccffcc; /* greenish */ }
+body.fall   { background-color: #fff2e6; /* orangish */ }
+
+body.winter > #site-footer {
+	background-image: url("https://www.w3schools.com/w3css/img_snowtops.jpg");
+	background-position: 0 -100px;
+	opacity: 0.8;
+	background-color: lightgray;
+}
+body.winter > div.header-footer-group { background-color: gray; }
+
+body.spring > #site-footer {
+	background-image: url("https://images2.minutemediacdn.com/image/upload/c_crop,h_1196,w_2121,x_0,y_218/f_auto,q_auto,w_1100/v1554930708/shape/mentalfloss/55573-istock-891978706.jpg");
+	background-position: 0 -200px;
+	opacity: 1;
+	background-color: #ffff99;
+}
+body.spring > div.header-footer-group { background-color: #ffff99; }
+
+body.summer > #site-footer {
+	background-image: url("https://www.zastavki.com/pictures/originals/2014/Nature___Seasons___Summer_Waiting_for_the_summer_rain_078345_.jpg");
+	background-position: 0 -600px;
+	opacity: 0.8;
+	background-color: #99ff99;
+}
+body.summer > div.header-footer-group { background-color: #99ff99; }
+
+body.fall   > .cover-color-overlay,
+body.fall   > #site-footer {
+	background-image: url("https://wallpapertag.com/wallpaper/full/d/d/0/845916-popular-seasonal-desktop-backgrounds-2560x1440-for-iphone.jpg");
+	background-position: 0 -200px;
+	opacity: 1;
+	background-color: orange;
+}
+body.fall   > div.header-footer-group { background-color: orangered; }
+/* */
+```
+
 ## gc-fade animation
 
 gc-fade animation is a combination of Javascript and CSS.
