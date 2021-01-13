@@ -10,7 +10,7 @@ The addons are as follows:
 
 ## gc_get_season
 
-gc_get_season is a PHP function that returns the following possible sting values:
+gc_get_season is a PHP function that returns the following possible string values:
 - spring
 - summer
 - autumn
@@ -28,12 +28,12 @@ The above will render as follows:
 
 `<body class="page-template-default page page-id-667 ... winter ...">`
 
-The following is an example setting seasonal CSS:
+The following is an example of setting seasonal CSS:
 
 ```
 /*
 **	Seasonal colors
-**	body class need to have season applied.
+**	body class needs to have a season applied.
 */
 body.winter { background-color: white; }
 body.spring { background-color: #ffffe6; /* yellowish */ }
@@ -81,7 +81,7 @@ gc-fade animation is a combination of JavaScript and CSS.
 
 This has two CSS classes that defines how often animation occurs as the content come into view as follows:
 - **gc-show-on-scroll** (every time the content comes into view)
-- **gc-show-once-on-scroll** (only one time when the content comes into view)
+- **gc-show-once-on-scroll** (only first time when the content comes into view)
 
 This has five CSS classes that animate the content as follows:
 - **gc-fade-in** (fade into view)
@@ -123,7 +123,7 @@ The above example of shortcode is rendered as follows:
 
 `<div class="gc-counter" id="cups-1" data-start="1000" data-end="2000" data-inc="50" data-interval="80">2000</div>`
 
-As the div comes into view, the data attribute are read and then recursively calls the JavaScript setTimeout function.  The gc_counter shortcode will fail if **start** is greater than **end**, **inc** less than 1, **int** less than 10 or **int** greater than 999 (interval less than 100th of a second or one second and larger than a second).
+As the div comes into view, the data attributes are read and then recursively calls the JavaScript setTimeout function.  The gc_counter shortcode will fail if **start** is greater than **end**, **inc** less than 1, **int** less than 10 or **int** greater than 999 (interval less than 100th of a second or one second and larger than a second).
 
 ## gc_year
 
