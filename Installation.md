@@ -29,6 +29,12 @@ For this example I am going to configure this to be a child theme for the Twenty
 1. Rename the _ThemeName-child_ folder to the appropriate name (the Twenty Twenty-One theme folder name is _twentytwentyone_, so rename the folder to _twentytwentyone-child_).
 1. Globally search and replace 'Twenty Twenty' with the new theme name ('Twenty Twenty' change to 'Twenty Twenty-One', this will be in two occurrences in _Style.css_ file and one occurrence in _function.php_ file).
 1. Globally search and replace 'twentytwenty' with the new theme name ('twentytwenty' change to 'twentytwentyone', this will be in one occurrence in _Style.css_ file).
+1. Optionally, download the screenshot image of the parent theme:
+   - From the _Themes_ page, click the **Theme Details** button.
+   - From the _Themes Details_ form, right click the image and select **_Save image as ..._**
+   - From the **_Save as_** form, navigate to the folder in step 2 and click the **Save** button.
+   - Right click the saved image and edit the image with your favorite image editor.
+   - Add the text of _**Child**_ to the screenshot image and save the changes.
 
 ## Create ZIP Child Theme
 
