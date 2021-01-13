@@ -104,6 +104,10 @@ Each usage requires adding two CSS classes to the block:
 - gc-show-once-on-scroll gc-fade-right
 - gc-show-once-on-scroll gc-fade-left
 
+This is an example of some HTML with gc-fade styling:
+
+`<p class="has-text-align-center gc-show-on-scroll gc-fade-up"><strong>Fade up</strong></p>`
+
 ## gc_counter animation
 
 gc_counter animation is combination of PHP (shortcode), Javascript and CSS.  The gc_counter shortcode only creates the spinning counter.  The gc_counter shortcode does not involve the database.
