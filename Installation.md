@@ -27,7 +27,8 @@ For this example I am going to configure this to be a child theme for the Twenty
 
 1. Launch editor.
 1. Rename the _ThemeName-child_ folder to the appropriate name (the Twenty Twenty-One theme folder name is _twentytwentyone_, so rename the folder to _twentytwentyone-child_).
-1. ...
+1. Globally search and replace 'Twenty Twenty' with the new theme name ('Twenty Twenty' change to 'Twenty Twenty-One', this will be in two occurrences in _Style.css_ file and one occurrence in _function.php_ file).
+1. Globally search and replace 'twentytwenty' with the new theme name ('twentytwenty' change to 'twentytwentyone', this will be in one occurrence in _Style.css_ file).
 
 ## Create ZIP Child Theme
 
