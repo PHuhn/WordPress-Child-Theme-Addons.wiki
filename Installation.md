@@ -15,7 +15,7 @@ The following is an article on child themes by Nick Schäferhoff: [How To Create
 1. Click the green **Code** button and select the _Download ZIP_ option.
 1. Go to the _Download_ folder (can select _Show in folder_).
 1. Locate the download and start to extract the content (can right click and select _Extract All..._).
-1. In the extract form navigate to an appropriate folder.
+1. In the extract form navigate to an appropriate folder and extract the files.
 
 ## Configure for specific child theme
 
@@ -38,7 +38,7 @@ For this example I am going to configure this to be a child theme for the Twenty
 
 ## Create ZIP Child Theme
 
-1. Create a zip file named appropriately name (the Twenty Twenty-One theme folder name is _twentytwentyone_, so name the file _twentytwentyone-child.zip_).
+1. Create a zip file named appropriately (the Twenty Twenty-One theme folder name is _twentytwentyone_, so name the file _twentytwentyone-child.zip_).
 1. Select and copy the folder from step 2 of _Configure for specific child theme_.
 1. Paste the above folder into the zip file.
 
