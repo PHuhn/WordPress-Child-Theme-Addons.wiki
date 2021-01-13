@@ -1,6 +1,6 @@
 # Installation
 
-Creating a child theme is a best practices for WordPress theme usage.  Themes are updated periodically.  If one makes changes to a theme, and then updates the theme to a new version, the changes are lost and will now have to be reapplied.  The suggested solution to this problem is a child theme.  Any and all changes should be made to the child theme.  For a child theme, you need at least three things:
+Creating a child theme is a best practice for WordPress theme usage.  Themes are updated periodically.  If one makes changes to a theme, and then updates the theme to a new version, the changes are lost and will now have to be reapplied.  The suggested solution to this problem is a child theme.  Any and all changes should be made to the child theme.  For a child theme, you need at least three things:
 
 1. folder name <theme>-child
 1. Containing function.php
@@ -17,7 +17,7 @@ The following is an article on child themes by Nick Schäferhoff: [How To Create
 1. Locate the download and start to extract the content (can right click and select _Extract All..._).
 1. In the extract form navigate to an appropriate folder and extract the files.
 
-## Configure for specific child theme
+## Configure for a specific child theme
 
 Note: I built the current child theme while using the Twenty-Twenty parent theme.
 
@@ -39,7 +39,7 @@ For this example I am going to configure this to be a child theme for the Twenty
 ## Create ZIP Child Theme
 
 1. Create a zip file named appropriately (the Twenty Twenty-One theme folder name is _twentytwentyone_, so name the file _twentytwentyone-child.zip_).
-1. Select and copy the folder from step 2 of _Configure for specific child theme_.
+1. Select and copy the folder from step 2 of _Configure for a specific child theme_.
 1. Paste the above folder into the zip file.
 
 ## Install Child Theme
