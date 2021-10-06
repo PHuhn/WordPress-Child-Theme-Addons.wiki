@@ -173,8 +173,11 @@ Posts can be selected in any combination of three way:
 - tag:       a post tag.
 
 The following is an example of the shortcode:
+
 `[gc_box_posts format='rectangle' category_slug='meetings' tag_slug='2020' posts_per_row=3 showposts=6]`
+
 or
+
 `[gc_box_posts format='circle' category_slug='hnv-blogs' showposts=5]`
 
 The arguments are as follows:
@@ -184,6 +187,26 @@ The arguments are as follows:
 - tag_slug:      (default to none) a post tag slug or comma seperated slugs, if blank then see category_slug
 - posts_per_row: (default is 5) the number of posts displayed in a row,
 - showposts:     (default is 5) the number of posts to displayed.
+
+The shortcode is rendered as follows:
+
+```
+<div class="gc-box-item">
+    <a href="http://localhost:9137/index.php/2020/03/04/connected-vehicles-the-road-ahead-with-sanjay-khunger/">
+        <div class="gc-rect-image"><img src="http://localhost:9137/wp-content/uploads/2020/06/cv-165px.jpg" alt="connected vehicle"></div>
+        <div class="gc-rect-content"><p>Connected Vehicles: The Road Ahead ...</p></div>
+    </a>
+</div>
+```
+or
+```
+<div class="gc-box-item">
+    <a href="http://localhost:9137/index.php/2021/09/23/different-cultural-mindsets/">
+        <div class="gc-circle-tag"><img src="http://localhost:9137/wp-content/uploads/2021/09/no-photo-225x300.jpg" alt=""></div>
+        <p>Different Cultural Mindsets</p>
+    </a>
+</div>
+```
 
 ## gc_year
 
