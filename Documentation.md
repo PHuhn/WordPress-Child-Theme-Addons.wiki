@@ -122,11 +122,11 @@ The following is an example of the shortcode:
 `[gc_counter id="cups-1" start="1000" end="2000" inc="50" interval="80"]`
 
 The arguments are as follows:
-- id    (not require) will assign a div id
-- start (defaults to 0) is the starting counter value
-- end   (defaults to 100) is the ending counter value
-- inc   (defaults to 5, not less than 1) is the incremental value of the counter
-- interval  (defaults to 100) is the number of milliseconds between increments
+- id:    (not require) will assign a div id
+- start: (defaults to 0) is the starting counter value
+- end:   (defaults to 100) is the ending counter value
+- inc:   (defaults to 5, not less than 1) is the incremental value of the counter
+- interval:  (defaults to 100) is the number of milliseconds between increments
 
 The above example of shortcode is rendered as follows:
 
@@ -157,9 +157,39 @@ The above example of shortcode is rendered as follows:
 
 ```
 <div class="gc-marquee" id="marq-1" style="height: 80px;background-color: black;color: #dddddd;">
-    <h3 class="gc-scrollingtext" data-millisec="10000" style="margin: 15px auto;font-weight: bold;">Short marquee text!</h3>
+    <h3 class="gc-scrollingtext" data-millisec="10000" style="margin: 15px auto;font-weight: bold;">Short marquee text! </h3>
 </div>
 ```
+
+## gc_type_writer animation
+
+gc_type_writer animation is a combination of PHP (shortcode), Javascript and CSS. gc_type_writer displays text a letter or word at a time.
+
+The following are examples of the shortcode:
+
+`[gc_type_writer id="tw-1" text="Short type writer text!" type="letter" milli-sec="60" bg-color="black" text-color="#dddddd" text-tag="h3" weight="bold"]`
+
+or:
+
+`[gc_type_writer id="tw-2" text="Short type writer text!" type="word" milli-sec="450" bg-color="darkgray" text-color="red" text-tag="p" weight="bold"]`
+
+The arguments are as follows:
+- id:         (not require) assigns an id for the tag (id value must be unique on the page),
+- text:       (required) text for the type writer,
+- type:       (default is letter) options of letter/word,
+- milli-sec:  (default 50 or 1/20 seconds) # of milliseconds between typing,
+- bg-color:   (system default) background color applied to the tag,
+- text-color: (system default) font color applied to the tag,
+- text-tag:   (default is p) HTML tag value,
+- weight:     (defaults to none) font-weight style applied to the tag.
+
+```
+<h3 id="tw-1" class="gc-show-once-on-scroll gc-type-writer gc-is-visible" data-millisec="60" style="background-color: black;color: #dddddd;font-weight: bold;">Short type writer text! </h3>
+```
+
+or:
+
+`<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer gc-is-visible" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short type writer text! </p>`
 
 ## gc_box_posts
 
@@ -202,7 +232,7 @@ or
 ```
 <div class="gc-box-item">
     <a href="http://localhost:9137/index.php/2021/09/23/different-cultural-mindsets/">
-        <div class="gc-circle-tag"><img src="http://localhost:9137/wp-content/uploads/2021/09/no-photo-225x300.jpg" alt=""></div>
+        <div class="gc-circle-tag"><img src="http://localhost:9137/wp-content/uploads/2021/09/no-photo-225x300.jpg" alt="avatar"></div>
         <p>Different Cultural Mindsets</p>
     </a>
 </div>
