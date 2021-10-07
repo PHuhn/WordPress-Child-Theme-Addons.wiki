@@ -157,8 +157,8 @@ The arguments are as follows:
 The above example of shortcode is rendered as follows:
 
 ```
-<div class="gc-marquee" id="marq-1" style="height: 80px;background-color: black;color: #dddddd;">
-    <h3 class="gc-scrollingtext" data-millisec="10000" style="margin: 15px auto;font-weight: bold;">Short marquee text! </h3>
+<div class="gc-marquee" role="marquee" id="marq-1" aria-label="Short marquee text!" style="height: 80px;background-color: black;color: #dddddd;">
+   <h3 class="gc-scrollingtext" aria-hidden="true" data-millisec="10000" style="margin: 15px auto;font-weight: bold;">Short marquee text!</h3>
 </div>
 ```
 
@@ -184,13 +184,11 @@ The arguments are as follows:
 - text-tag:   (default is p) HTML tag value,
 - weight:     (defaults to none) font-weight style applied to the tag.
 
-```
-<h3 id="tw-1" class="gc-show-once-on-scroll gc-type-writer gc-is-visible" data-millisec="60" style="background-color: black;color: #dddddd;font-weight: bold;">Short type writer text! </h3>
-```
+`<h3 id="tw-1" class="gc-show-once-on-scroll gc-type-writer" data-millisec="60" style="background-color: black;color: #dddddd;font-weight: bold;">Short type writer text! </h3>`
 
 or:
 
-`<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer gc-is-visible" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short type writer text! </p>`
+`<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short type writer text! </p>`
 
 ## gc_box_posts
 
@@ -222,18 +220,18 @@ The arguments are as follows:
 The shortcode is rendered as follows:
 
 ```
-<div class="gc-box-item">
-    <a href="http://localhost:9137/index.php/2020/03/04/connected-vehicles-the-road-ahead-with-sanjay-khunger/">
-        <div class="gc-rect-image"><img src="http://localhost:9137/wp-content/uploads/2020/06/cv-165px.jpg" alt="connected vehicle"></div>
+<div class="gc-box-item" role="cell">
+    <a href="http://localhost:9100/index.php/2020/03/04/connected-vehicles-the-road-ahead-with-sanjay-khunger/">
+        <div class="gc-rect-image"><img src="http://localhost:9100/wp-content/uploads/2020/06/cv-165px.jpg" alt="Connected Vehicle"></div>
         <div class="gc-rect-content"><p>Connected Vehicles: The Road Ahead ...</p></div>
     </a>
 </div>
 ```
 or
 ```
-<div class="gc-box-item">
-    <a href="http://localhost:9137/index.php/2021/09/23/different-cultural-mindsets/">
-        <div class="gc-circle-tag"><img src="http://localhost:9137/wp-content/uploads/2021/09/no-photo-225x300.jpg" alt="avatar"></div>
+<div class="gc-box-item" role="cell">
+    <a href="http://localhost:9100/index.php/2021/09/23/different-cultural-mindsets/">
+        <div class="gc-circle-tag"><img src="http://localhost:9100/wp-content/uploads/2021/09/no-photo-225x300.jpg" alt="avatar"></div>
         <p>Different Cultural Mindsets</p>
     </a>
 </div>
