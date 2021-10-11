@@ -8,6 +8,8 @@ The addons are as follows:
 - gc_counter animation (shortcode, js and CSS)
 - gc_marquee animation (shortcode, js and CSS)
 - gc_type_writer animation (shortcode, js and CSS)
+- gc_slider animation (shortcode, js and CSS)
+- gc_image_item animation (shortcode, js and CSS)
 - gc_box_posts (shortcode and CSS)
 - gc_year (shortcode)
 
