@@ -6,8 +6,11 @@ The addons are as follows:
 - gc_get_season (PHP function)
 - gc-fade animation (js and CSS)
 - gc_counter animation (shortcode, js and CSS)
-- gc_marquee animation (shortcode, js and CSS)
+- [gc_marquee animation](#gc_marquee) (shortcode, js and CSS)
 - gc_type_writer animation (shortcode, js and CSS)
+- [gc_slider animation](#gc_slider) (shortcode, js and CSS)
+- gc_image_item animation (shortcode, js and CSS)
+- gc_slider and gc_image_item
 - gc_box_posts (shortcode and CSS)
 - gc_year (shortcode)
 
@@ -135,7 +138,7 @@ The above example of shortcode is rendered as follows:
 
 As the div comes into view, the data attributes are read and then recursively calls the JavaScript setTimeout function.  The gc_counter shortcode will fail if **start** is greater than **end**, **inc** less than 1, **int** less than 10 or **int** greater than 999 (interval less than 100th of a second or one second and larger than a second).
 
-## gc_marquee animation
+## <div name='gc_marquee'>gc_marquee animation</div>
 
 gc_marquee animation is a combination of PHP (shortcode), Javascript and CSS.  gc_marquee displays a marquee/ticker.
 
@@ -189,6 +192,150 @@ The arguments are as follows:
 or:
 
 `<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short type writer text! </p>`
+
+## <div name='gc_slider'>gc_slider animation</div>
+
+[gc_slider] returns the HTML code for an animated GC slider.
+[gc_slider] is a two part shortcode as follows [gc_slider]content[/gc_slider].  The content is imbedded and should be another list of shortcodes.  Also see the [gc_image_item] shortcode.
+This is a wrapper for another shortcodes or content.  It renders a
+collection of items, all set to display: none (i.e. hidden).
+The JavaScript loops through allow each one to display the item.
+
+Note:
+
+That [gc_slider] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+
+[gc_slider] shortcode example:
+
+[gc_slider type='image' aria_label='Beautiful sunrises on Lake Huron' milli_sec='5500' bg_color='#dddddd' text_color='brown']Your content here...[/gc_slider]
+
+The arguments are as follows:
+- id:         (not require) assigns an id for the tag (**'id'** value must be unique on the page),
+- type:       (required, default none) type/role of slider, options are img/list,
+- aria_label: (default 'Marketing images') accessibility value for the slider,
+- milli_sec:  (default 5000 or 5 seconds) # of milliseconds to finish one full pass,
+- header:     (default none) header for the slider,
+- footer:     (default none) footer for the slider,
+- bg_color:   (default none) background color applied to outer div tag,
+- text_color: (default none) font color applied to outer div tag.
+
+The above example of shortcode is rendered as follows:
+
+```
+<div  id="is-1" class='gc-slider' role='slider' aria-label="Beautiful sunrises on Lake Huron" style='color: brown;background-color: #dddddd;' onmouseover='gc_slider_hover( this )' onmouseout='gc_slider_hover_leave( this )' data-millisec='5500'>
+    <div aria-hidden='true' class='gc-slider-header'>Sunrises</div>
+    <div aria-hidden='true' class='gc-slider-items'>
+
+Your content here...
+
+    </div>
+    <div aria-hidden='true' class='gc-slider-footer'></div>
+    <div aria-hidden='true' class='gc-slider-counter'></div>
+</div>
+```
+
+## gc_image_item
+
+[gc_image_item] is used with the [gc_slider] shortcode.  This displays an image on one half of the screen and the title on the other half.  Both the image and the title slide in on the **'image_side'**.  The animation is done by CSS @keyframes.
+
+Note:
+
+That [gc_slider] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+
+Example:
+
+[gc_image_item id='ii-1' image_id='22' image_title='Beautiful sunrise' image_side='right' bg_color='#dddddd' text_color='brown']
+
+The arguments are as follows:
+- id:              (not require) assigns an id for the tag (**'id'** value must be unique on the page),
+- image_id:        (default is none) id for an image, use either **'image_id'** or **'image_url'** to get image,
+- image_title:     (required, default none) display message (title) beside the image,
+- title_font_size: (required, default '60px') Font size of the image_title value,
+- image_side:      (required, default 'right') which side the image is on, options right/left,
+- image_url:       (default none) use either **'image_id'** or **'image_url'** to define which image,
+- image_alt:       (default none) needed if used **'image_url'**, if **'image_id'** used, it can get the value from the image (if available),
+- bg_color:        (default none) background color applied to title div tag,
+- text_color:      (default none) font color applied to title div tag.
+
+The above example of shortcode is rendered as follows:
+
+```
+<div  id="ii-1" class='gc-img-slider-item' role='img' style='color: black;background-color: #eeeeee;'>
+    <div class='gc-fadeInRightBig gc-img-slider-title'>
+        <p style='font-size: 60px;'>Beautiful sunrise</p>
+    </div>
+    <div class='gc-fadeInRight gc-img-slider-image'>
+        <img src='http://localhost:9137/wp-content/uploads/2021/10/img_2768_2400-1024x768.jpg' alt='Sunrise on Lake Huron'/>
+    </div>
+</div>
+```
+
+## gc_slider and gc_image_item
+
+Combine the [gc_slider] with the [gc_image_item] to create an image slider.
+
+If one needs to apply additional CSS, then I suggest using an **'id'** for the slider for a reference selector.  Then I suggest the **'id'** might be best to be unique across the site.
+
+Example:
+
+```
+[gc_slider id='is-1' type='image' aria_label='Beautiful sunrises on Lake Huron' title='Sunrises' milli_sec='5500' bg_color='#dddddd' text_color='brown']
+[gc_image_item id='ii-1' image_id='1370' image_title='Beautiful sunrise' image_side='right' bg_color='#eeeeee' text_color='black']
+[gc_image_item id='ii-2' image_id='1369' image_title='Another sunrise' image_side='left' bg_color='#eeeeee' text_color='brown']
+[gc_image_item id='ii-3' image_id='1368' image_title='Beautiful sunrise' image_side='right' bg_color='#eeeeee' text_color='black']
+[gc_image_item id='ii-4' image_id='1367' image_title='Another sunrise' image_side='left' bg_color='#eeeeee' text_color='brown']
+[/gc_slider]
+```
+
+The above example of shortcode is rendered as follows:
+
+```
+<div id="is-1" class="gc-slider" role="slider" aria-label="Beautiful sunrises on Lake Huron" style="color: brown;background-color: #dddddd;" onmouseover="gc_slider_hover( this )" onmouseout="gc_slider_hover_leave( this )" data-millisec="5500">
+    <div aria-hidden="true" class="gc-slider-header"></div>
+    <div aria-hidden="true" class="gc-slider-items" role="image">
+
+<div id="ii-1" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: none;">
+    <div class="gc-fadeInRightBig gc-img-slider-title">
+        <p style="font-size: 60px;">Beautiful sunrise</p>
+    </div>
+    <div class="gc-fadeInRight gc-img-slider-image">
+        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2768_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+    </div>
+</div>
+
+<div id="ii-2" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
+    <div class="gc-fadeInLeft gc-img-slider-image">
+        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+    </div>
+    <div class="gc-fadeInLeftBig gc-img-slider-title">
+        <p style="font-size: 60px;">Another sunrise</p>
+    </div>
+</div>
+
+<div id="ii-3" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: table;">
+    <div class="gc-fadeInRightBig gc-img-slider-title">
+        <p style="font-size: 60px;">Beautiful sunrise</p>
+    </div>
+    <div class="gc-fadeInRight gc-img-slider-image">
+        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2732_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+    </div>
+</div>
+
+<div id="ii-4" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
+    <div class="gc-fadeInLeft gc-img-slider-image">
+        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+    </div>
+    <div class="gc-fadeInLeftBig gc-img-slider-title">
+        <p style="font-size: 60px;">Another sunrise</p>
+    </div>
+</div>
+
+
+    </div>
+    <div aria-hidden="true" class="gc-slider-footer"></div>
+    <div aria-hidden="true" class="gc-slider-counter">3 of 4</div>
+</div>
+```
 
 ## gc_box_posts
 
