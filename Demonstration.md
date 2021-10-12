@@ -164,4 +164,16 @@ To demonstrate the animation, create a page and paste the following HTML blocks.
 <!-- /wp:shortcode --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
+
+<!-- wp:group {"className":"gc-marquee"} -->
+<div class="wp-block-group gc-marquee"><!-- wp:shortcode -->
+[gc_marquee text="The quick brown fox jumps over the lazy dog." milli-sec="8000"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"gc-marquee"} -->
+<div class="wp-block-group alignfull gc-marquee"><!-- wp:shortcode -->
+[gc_marquee text="The quick brown fox jumps over the lazy dog." text-tag="h4" bg-color="gray" height="80" margin="20" milli-sec="10000"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
 ```
