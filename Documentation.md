@@ -237,7 +237,12 @@ Your content here...
 
 ## gc_image_item
 
-[gc_image_item] is used with the [gc_slider] shortcode.  This displays an image on one half of the screen and the title on the other half.  Both the image and the title slide in on the **'image_side'**.  The animation is done by CSS @keyframes.
+[gc_image_item] is used with the [gc_slider] shortcode.  This displays an image on one half of the screen and the title on the other half.  Both the image and the title slide in on the **'image_side'**.  The animation is done by CSS @keyframes.  Added four new animations for this feature as follow:
+
+- gc-fadeInLeft
+- gc-fadeInLeftBig
+- gc-fadeInRight
+- gc-fadeInRightBig
 
 Note:
 
