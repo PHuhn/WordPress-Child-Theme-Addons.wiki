@@ -11,6 +11,7 @@ The addons are as follows:
 - [gc_slider animation](#gc_slider) (shortcode, js and CSS)
 - gc_image_item animation (shortcode, js and CSS)
 - gc_slider and gc_image_item
+- gc_slider and hand crafted content
 - gc_box_posts (shortcode and CSS)
 - gc_year (shortcode)
 
@@ -334,6 +335,57 @@ The above example of shortcode is rendered as follows:
     </div>
     <div aria-hidden="true" class="gc-slider-footer"></div>
     <div aria-hidden="true" class="gc-slider-counter">3 of 4</div>
+</div>
+```
+
+## gc_slider and hand crafted content
+
+The [gc_slider] can also be used with hand crafted HTML content.
+
+```
+[gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
+<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+ <div style="width: 50%; display: table-cell;">&nbsp;</div>
+ <div class="gc-fadeInRight" style="width: 50%; border: 1px solid navy; display: table-cell;">
+  <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
+  <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
+ </div>
+</div>
+<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+ <div class="gc-fadeInLeft" style="width: 50%; border: 1px solid navy; display: table-cell;">
+  <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
+  <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
+ </div>
+ <div style="width: 50%; display: table-cell;">&nbsp;</div>
+</div>
+[/gc_slider]
+```
+
+The above example of shortcode is rendered as follows:
+
+```
+<div id="ts-1" class="gc-slider" role="slider" aria-label="Two projects" style="color: navy;background-color: #eeeeee;" onmouseover="gc_slider_hover( this )" onmouseout="gc_slider_hover_leave( this )" data-millisec="6000">
+	<div aria-hidden="false" class="gc-slider-header"></div>
+	<div aria-hidden="true" class="gc-slider-items" role="list">
+
+<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+<div style="width: 50%; display: table-cell;">&nbsp;</div>
+<div class="gc-fadeInRight" style="width: 50%; border: 1px solid navy; display: table-cell;">
+<h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
+<p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
+<p></p></div>
+</div>
+<div class="gc-img-slider-item" role="listitem" style="display: table; min-height: 200px;">
+<div class="gc-fadeInLeft" style="width: 50%; border: 1px solid navy; display: table-cell;">
+<h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
+<p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
+<p></p></div>
+<div style="width: 50%; display: table-cell;">&nbsp;</div>
+</div>
+
+	</div>
+	<div aria-hidden="false" class="gc-slider-footer"></div>
+	<div aria-hidden="false" class="gc-slider-counter">2 of 2</div>
 </div>
 ```
 
