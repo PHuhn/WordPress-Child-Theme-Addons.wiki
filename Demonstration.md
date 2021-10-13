@@ -176,4 +176,25 @@ To demonstrate the animation, create a page and paste the following HTML blocks.
 [gc_marquee text="The quick brown fox jumps over the lazy dog." text-tag="h4" bg-color="gray" height="80" margin="20" milli-sec="10000"]
 <!-- /wp:shortcode --></div>
 <!-- /wp:group -->
+
+<!-- wp:group -->
+<div class="wp-block-group"><!-- wp:shortcode -->
+[gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
+<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+ <div style="width: 50%; display: table-cell;">&nbsp;</div>
+ <div class="gc-fadeInRight gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
+  <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
+  <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
+ </div>
+</div>
+<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+ <div class="gc-fadeInLeft gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
+  <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
+  <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
+ </div>
+ <div style="width: 50%; display: table-cell;">&nbsp;</div>
+</div>
+[/gc_slider]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
 ```
