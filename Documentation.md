@@ -105,11 +105,20 @@ Each usage requires adding two CSS classes to the block:
 - gc-show-on-scroll gc-fade-down
 - gc-show-on-scroll gc-fade-right
 - gc-show-on-scroll gc-fade-left
+- gc-show-on-scroll gc-fadeInLeft
+- gc-show-on-scroll gc-fadeInLeftBig
+- gc-show-on-scroll gc-fadeInRight
+- gc-show-on-scroll gc-fadeInRightBig
 - gc-show-once-on-scroll gc-fade-in
 - gc-show-once-on-scroll gc-fade-up
 - gc-show-once-on-scroll gc-fade-down
 - gc-show-once-on-scroll gc-fade-right
 - gc-show-once-on-scroll gc-fade-left
+- gc-show-once-on-scroll gc-fadeInLeft
+- gc-show-once-on-scroll gc-fadeInLeftBig
+- gc-show-once-on-scroll gc-fadeInRight
+- gc-show-once-on-scroll gc-fadeInRightBig
+
 
 Additional stand-alone animation:
 - gc-pulse
@@ -297,67 +306,66 @@ The above example of shortcode is rendered as follows:
 
 ```
 <div id="is-1" class="gc-slider" role="slider" aria-label="Beautiful sunrises on Lake Huron" style="color: brown;background-color: #dddddd;" onmouseover="gc_slider_hover( this )" onmouseout="gc_slider_hover_leave( this )" data-millisec="5500">
-    <div aria-hidden="true" class="gc-slider-header"></div>
-    <div aria-hidden="true" class="gc-slider-items" role="image">
+	<div aria-hidden="true" class="gc-slider-header"></div>
+	<div aria-hidden="true" class="gc-slider-items" role="image">
 
-<div id="ii-1" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: none;">
-    <div class="gc-fadeInRightBig gc-img-slider-title">
-        <p style="font-size: 60px;">Beautiful sunrise</p>
-    </div>
-    <div class="gc-fadeInRight gc-img-slider-image">
-        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2768_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
-    </div>
+<div id="ii-1" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: table;">
+	<div class="gc-fadeInRightBig gc-is-visible gc-img-slider-title">
+		<p style="font-size: 60px;">Beautiful sunrise</p>
+	</div>
+	<div class="gc-fadeInRight gc-is-visible gc-img-slider-image">
+		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_2768_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+	</div>
 </div>
 
 <div id="ii-2" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
-    <div class="gc-fadeInLeft gc-img-slider-image">
-        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
-    </div>
-    <div class="gc-fadeInLeftBig gc-img-slider-title">
-        <p style="font-size: 60px;">Another sunrise</p>
-    </div>
+	<div class="gc-fadeInLeft gc-is-visible gc-img-slider-image">
+		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+	</div>
+	<div class="gc-fadeInLeftBig gc-is-visible gc-img-slider-title">
+		<p style="font-size: 60px;">Another sunrise</p>
+	</div>
 </div>
 
-<div id="ii-3" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: table;">
-    <div class="gc-fadeInRightBig gc-img-slider-title">
-        <p style="font-size: 60px;">Beautiful sunrise</p>
-    </div>
-    <div class="gc-fadeInRight gc-img-slider-image">
-        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_2732_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
-    </div>
+<div id="ii-3" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: none;">
+	<div class="gc-fadeInRightBig gc-is-visible gc-img-slider-title">
+		<p style="font-size: 60px;">Beautiful sunrise</p>
+	</div>
+	<div class="gc-fadeInRight gc-is-visible gc-img-slider-image">
+		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_2732_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+	</div>
 </div>
 
 <div id="ii-4" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
-    <div class="gc-fadeInLeft gc-img-slider-image">
-        <img src="http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
-    </div>
-    <div class="gc-fadeInLeftBig gc-img-slider-title">
-        <p style="font-size: 60px;">Another sunrise</p>
-    </div>
+	<div class="gc-fadeInLeft gc-is-visible gc-img-slider-image">
+		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
+	</div>
+	<div class="gc-fadeInLeftBig gc-is-visible gc-img-slider-title">
+		<p style="font-size: 60px;">Another sunrise</p>
+	</div>
 </div>
 
-
-    </div>
-    <div aria-hidden="true" class="gc-slider-footer"></div>
-    <div aria-hidden="true" class="gc-slider-counter">3 of 4</div>
+	</div>
+	<div aria-hidden="true" class="gc-slider-footer"></div>
+	<div aria-hidden="true" class="gc-slider-counter">1 of 4</div>
 </div>
 ```
 
 ## gc_slider and hand crafted content
 
-The [gc_slider] can also be used with hand crafted HTML content.
+The [gc_slider] can also be used with hand crafted HTML content.  The following has two written content areas flying in from either direction.
 
 ```
 [gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
 <div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
  <div style="width: 50%; display: table-cell;">&nbsp;</div>
- <div class="gc-fadeInRight" style="width: 50%; border: 1px solid navy; display: table-cell;">
+ <div class="gc-fadeInRight gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
   <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
   <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
  </div>
 </div>
 <div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
- <div class="gc-fadeInLeft" style="width: 50%; border: 1px solid navy; display: table-cell;">
+ <div class="gc-fadeInLeft gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
   <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
   <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
  </div>
@@ -375,13 +383,13 @@ The above example of shortcode is rendered as follows:
 
 <div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
 <div style="width: 50%; display: table-cell;">&nbsp;</div>
-<div class="gc-fadeInRight" style="width: 50%; border: 1px solid navy; display: table-cell;">
+<div class="gc-fadeInRight gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
 <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
 <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
 <p></p></div>
 </div>
 <div class="gc-img-slider-item" role="listitem" style="display: table; min-height: 200px;">
-<div class="gc-fadeInLeft" style="width: 50%; border: 1px solid navy; display: table-cell;">
+<div class="gc-fadeInLeft gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
 <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
 <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
 <p></p></div>
