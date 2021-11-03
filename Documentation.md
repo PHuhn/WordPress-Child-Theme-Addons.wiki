@@ -255,7 +255,7 @@ Your content here...
 
 Note:
 
-That [gc_slider] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+That [gc_slider] will remove `<br />` from the output.  If you want to use a br in the imbedded content, try using a `<br/>` instead.
 
 Example:
 
