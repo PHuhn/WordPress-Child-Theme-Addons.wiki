@@ -353,7 +353,7 @@ The above example of shortcode is rendered as follows:
 
 ## gc_slider and hand crafted content
 
-The [gc_slider] can also be used with hand crafted HTML content.  The following has two written content areas flying in from either direction.
+The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with class of **gc-img-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
 
 ```
 [gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
