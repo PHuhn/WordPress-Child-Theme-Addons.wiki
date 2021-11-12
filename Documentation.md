@@ -402,6 +402,25 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
+The [gc_slider] can also be used with 100% width HTML content.  The following has images flying in from either direction.
+
+```
+[gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#f9f9f9' text_color='navy']
+<div class='gc-img-slider-item' role='listitem' style='display: none; min-height: 200px;'>
+ <div class='gc-fadeInRight gc-is-visible' style='width: 100%; display: table-cell;'>
+  <img src='http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400.jpg' alt='Lake Huron Sunrise'>
+  <h4 style='width: 100%; text-align: center; margin: 0; padding: 0;'>Lake Huron Sunrise</h4>
+ </div>
+</div>
+<div class='gc-img-slider-item' role='listitem' style='display: none; min-height: 200px;'>
+ <div class='gc-fadeInLeft gc-is-visible' style='width: 100%; display: table-cell;'>
+  <img src='http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400.jpg' alt='Lake Huron Sunrise'>
+  <h4 style='width: 100%; text-align: center; margin: 0; padding: 0;'>Another Lake Huron Sunrise</h4>
+ </div>
+</div>
+[/gc_slider]
+```
+
 ## gc_box_posts
 
 gc_box_posts is a PHP (shortcode) function and CSS, that lists posts in two formats.  The formats are as follows:
