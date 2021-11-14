@@ -10,6 +10,7 @@ The addons are as follows:
 - gc_type_writer animation (shortcode, js and CSS)
 - [gc_slider animation](#gc_slider) (shortcode, js and CSS)
 - gc_image_item animation (shortcode, js and CSS)
+- gc_slider_item animation (shortcode, js and CSS)
 - gc_slider and gc_image_item
 - gc_slider and hand crafted content
 - gc_box_posts (shortcode and CSS)
@@ -275,7 +276,7 @@ The arguments are as follows:
 The above example of shortcode is rendered as follows:
 
 ```
-<div  id="ii-1" class='gc-img-slider-item' role='img' style='color: black;background-color: #eeeeee;'>
+<div  id="ii-1" class='gc-slider-item' role='img' style='color: black;background-color: #eeeeee;'>
     <div class='gc-fadeInRightBig gc-img-slider-title'>
         <p style='font-size: 60px;'>Beautiful sunrise</p>
     </div>
@@ -309,7 +310,7 @@ The above example of shortcode is rendered as follows:
 	<div aria-hidden="true" class="gc-slider-header"></div>
 	<div aria-hidden="true" class="gc-slider-items" role="image">
 
-<div id="ii-1" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: table;">
+<div id="ii-1" class="gc-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: table;">
 	<div class="gc-fadeInRightBig gc-is-visible gc-img-slider-title">
 		<p style="font-size: 60px;">Beautiful sunrise</p>
 	</div>
@@ -318,7 +319,7 @@ The above example of shortcode is rendered as follows:
 	</div>
 </div>
 
-<div id="ii-2" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
+<div id="ii-2" class="gc-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
 	<div class="gc-fadeInLeft gc-is-visible gc-img-slider-image">
 		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
 	</div>
@@ -327,7 +328,7 @@ The above example of shortcode is rendered as follows:
 	</div>
 </div>
 
-<div id="ii-3" class="gc-img-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: none;">
+<div id="ii-3" class="gc-slider-item" role="img" style="color: black; background-color: rgb(238, 238, 238); display: none;">
 	<div class="gc-fadeInRightBig gc-is-visible gc-img-slider-title">
 		<p style="font-size: 60px;">Beautiful sunrise</p>
 	</div>
@@ -336,7 +337,7 @@ The above example of shortcode is rendered as follows:
 	</div>
 </div>
 
-<div id="ii-4" class="gc-img-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
+<div id="ii-4" class="gc-slider-item" role="img" style="color: brown; background-color: rgb(238, 238, 238); display: none;">
 	<div class="gc-fadeInLeft gc-is-visible gc-img-slider-image">
 		<img src="http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400-1024x768.jpg" alt="Sunrise on Lake Huron">
 	</div>
@@ -351,20 +352,64 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
+## gc_slider_item
+
+[gc_slider_item] is used with the [gc_slider] shortcode.  
+This shortcode wrappers content.  [gc_slider_item] is a two part shortcode as follows:
+
+[gc_slider_item]content[/gc_slider_item]
+
+The animation is done by CSS @keyframes.
+
+Note:
+
+That [gc_slider_item] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+
+Example:
+```
+[gc_slider_item id='si-1' animate='fade-right' bg_color='#dddddd' text_color='brown']
+ <div style="display: table-cell; vertical-align: middle; heigth: 100px;">Hello World</div>
+[/gc_slider_item]
+```
+
+The arguments are as follows:
+
+- id:            An id for the outer tag (unique value on the page).
+- type:          Type/role of slider item, option is img/list (default is none),
+- animate:       Options for fade-in animation (default is none),
+  - fade-left
+  - fade-big-left
+  - fade-right
+  - fade-big-right
+  - fade-in
+  - fade-up
+  - fade-down
+- bg_color:      style background color applied to outer tag, default is none.
+- text_color:    style font color applied to outer tag, default is none.
+- border_color:  style for border, if value then 1px solid border, (default is none)
+
+The above example of shortcode is rendered as follows:
+
+```
+<div id="si-1" class="gc-slider-item gc-fadeInLeft gc-is-visible" aria-roledescription="slide" role="article" style="color: brown; background-color: #eeeeee; display: table;">
+  <div style="display: table-cell; vertical-align: middle; heigth: 100px;">Hello World</div>
+</div>
+```
+
 ## gc_slider and hand crafted content
 
-The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with class of **gc-img-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
+The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with class of **gc-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
 
 ```
 [gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
-<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+<div class="gc-slider-item" role="listitem" style="display: none; min-height: 200px;">
  <div style="width: 50%; display: table-cell;">&nbsp;</div>
  <div class="gc-fadeInRight gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
   <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
   <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
  </div>
 </div>
-<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+<div class="gc-slider-item" role="listitem" style="display: none; min-height: 200px;">
  <div class="gc-fadeInLeft gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
   <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
   <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
@@ -381,14 +426,14 @@ The above example of shortcode is rendered as follows:
 	<div aria-hidden="false" class="gc-slider-header"></div>
 	<div aria-hidden="true" class="gc-slider-items" role="list">
 
-<div class="gc-img-slider-item" role="listitem" style="display: none; min-height: 200px;">
+<div class="gc-slider-item" role="listitem" style="display: none; min-height: 200px;">
 <div style="width: 50%; display: table-cell;">&nbsp;</div>
 <div class="gc-fadeInRight gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
 <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 1</h3>
 <p>Nunc commodo lacinia ipsum, scelerisque cursus libero ullamcorper sed. Praesent fermentum nisl ac neque tristique porttitor. Sed lectus lacus, vestibulum at fermentum.</p>
 <p></p></div>
 </div>
-<div class="gc-img-slider-item" role="listitem" style="display: table; min-height: 200px;">
+<div class="gc-slider-item" role="listitem" style="display: table; min-height: 200px;">
 <div class="gc-fadeInLeft gc-is-visible" style="width: 50%; border: 1px solid navy; display: table-cell;">
 <h3 style="width: 100%; background-color: navy; color: white; text-align: center; margin: 0; padding: 10px 0;">Project 2</h3>
 <p>Cras metus quam, condimentum uven rutrum ediam. Sed vehicula atfringnu lobortis fermentum.</p>
@@ -406,13 +451,13 @@ The [gc_slider] can also be used with 100% width HTML content.  The following ha
 
 ```
 [gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#f9f9f9' text_color='navy']
-<div class='gc-img-slider-item' role='listitem' style='display: none; min-height: 200px;'>
+<div class='gc-slider-item' role='listitem' style='display: none; min-height: 200px;'>
  <div class='gc-fadeInRight gc-is-visible' style='width: 100%; display: table-cell;'>
   <img src='http://localhost:9137/wp-content/uploads/2021/10/img_2748_2400.jpg' alt='Lake Huron Sunrise'>
   <h4 style='width: 100%; text-align: center; margin: 0; padding: 0;'>Lake Huron Sunrise</h4>
  </div>
 </div>
-<div class='gc-img-slider-item' role='listitem' style='display: none; min-height: 200px;'>
+<div class='gc-slider-item' role='listitem' style='display: none; min-height: 200px;'>
  <div class='gc-fadeInLeft gc-is-visible' style='width: 100%; display: table-cell;'>
   <img src='http://localhost:9137/wp-content/uploads/2021/10/img_0132_2400.jpg' alt='Lake Huron Sunrise'>
   <h4 style='width: 100%; text-align: center; margin: 0; padding: 0;'>Another Lake Huron Sunrise</h4>
