@@ -10,7 +10,9 @@ The addons are as follows:
 - gc_type_writer animation (shortcode, js and CSS)
 - gc_slider animation (shortcode, js and CSS)
 - gc_image_item animation (shortcode, js and CSS)
+- gc_slider_item animation (shortcode, js and CSS)
 - gc_box_posts (shortcode and CSS)
+- gc_posts_slider animation (shortcode, js and CSS)
 - gc_year (shortcode)
 
 ## [Installation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Installation)
