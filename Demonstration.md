@@ -2,6 +2,8 @@
 
 To demonstrate the animation, create a page and paste the following HTML blocks.
 
+Come to this page and view the raw text for this page.  Copy from the 3 back ticks at the top to the 3 back ticks at the bottom.  In WordPress add a page and title it **GiveCamp Demo**.  Click on the **Options** icon (3 vertical . in upper right corner), and select **Code editor**.  In the editor area paste the raw content.  In the **Options** menu select **Visual editor**.  Save and publish and view the page.
+
 ```
 <!-- wp:heading {"textAlign":"center"} -->
 <h2 class="has-text-align-center">Fade always</h2>
