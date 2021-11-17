@@ -35,6 +35,7 @@ For this example I am going to configure this to be a child theme for the Twenty
    - From the **_Save as_** form, navigate to the folder in step 2 and click the **Save** button.
    - Right click the saved image and edit the image with your favorite image editor.
    - Add the text of _**Child**_ to the screenshot image and save the changes.
+1. Optionally, copy the **header.php** page from the parent theme and add to the child theme.  Make any changes to the **header.php** file in the child theme, such as seasonal feature discussed in the documentation.
 
 ## Create ZIP Child Theme
 
