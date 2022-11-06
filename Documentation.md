@@ -255,9 +255,13 @@ Your content here...
 - gc-fadeInRight
 - gc-fadeInRightBig
 
-Note:
+**Note:**
 
-That [gc_slider] will remove `&lt;br /&gt;` from the output.  If you want to use a br in the imbedded content, try using a `&lt;br/&gt;` instead.
+That [gc_slider] will remove 
+```html
+<br />
+```
+from the output.  If you want to use a **br** in the imbedded content, try using a **&lt;br/&gt;** instead (removing space).
 
 Example:
 
