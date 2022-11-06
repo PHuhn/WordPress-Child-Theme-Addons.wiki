@@ -213,9 +213,9 @@ This is a wrapper for another shortcodes or content.  It renders a
 collection of items, all set to display: none (i.e. hidden).
 The JavaScript loops through allow each one to display the item.
 
-Note:
+**Note:**
 
-That [gc_slider] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the imbedded content, try using a `<br/>` instead (removing the space).
 
 [gc_slider] shortcode example:
 
