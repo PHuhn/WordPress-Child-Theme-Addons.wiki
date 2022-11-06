@@ -257,11 +257,7 @@ Your content here...
 
 **Note:**
 
-That [gc_slider] will remove 
-```html
-<br />
-```
-from the output.  If you want to use a **br** in the imbedded content, try using a **&lt;br/&gt;** instead (removing space).
+That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the imbedded content, try using a `<br/>` instead (removing the space).
 
 Example:
 
@@ -366,9 +362,9 @@ This shortcode wrappers content.  [gc_slider_item] is a two part shortcode as fo
 
 The animation is done by CSS @keyframes.
 
-Note:
+**Note:**
 
-That [gc_slider_item] will remove <br /> from the output.  If you want to use a br in the imbedded content, try using a <br/> instead.
+That [gc_slider_item] will remove `<br />` from the output.  If you want to use a br in the imbedded content, try using a `<br/>` instead (remove the space).
 
 Example:
 ```
