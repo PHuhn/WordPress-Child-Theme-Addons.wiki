@@ -2,7 +2,10 @@
 
 Mega-menu is a menu that expands across the page (not so much down the page).  The mega-menu is a possible solution of a long menu dropdown or navigating sub-sub-menus.
 
-Unfortunately, menu CSS varies greatly from theme to theme, so I have coded 2 pure CSS solutions to create mega-menu dropdowns for the 2020 and 2022 themes.  Also, I give no guarantee that when all is done this will work.  For example, I don't think the 2022 mega-menu CSS will work if the menu is aligned right.  Two things need to happen to be able to use this feature:
+Unfortunately, menu CSS varies greatly from theme to theme, so I have coded 2 pure CSS solutions to create mega-menu dropdowns for the 2020 and 2022 themes.  Also, I give no guarantee that when all is done this will work.  For example, I don't think the 2022 mega-menu CSS will work if the menu is aligned right.
+
+Two things need to happen to be able to use this feature:
+
 1.  add the necessary CSS script to the child theme (2 solution),
 1.  configure the menu and add the CSS class to the main menu item.
 
