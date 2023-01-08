@@ -13,9 +13,9 @@ The addons are as follows:
 - gc_slider_item animation (shortcode, js and CSS)
 - gc_slider and gc_image_item
 - gc_slider and hand crafted content
-- gc_box_posts (shortcode and CSS)
-- gc_posts_slider animation (shortcode, js and CSS)
-- gc_year (shortcode)
+- [gc_box_posts](#gc_box_posts) (shortcode and CSS)
+- [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
+- [gc_year](#gc_year) (shortcode)
 
 ## gc_get_season
 
@@ -467,7 +467,7 @@ The [gc_slider] can also be used with 100% width HTML content.  The following ha
 [/gc_slider]
 ```
 
-## gc_box_posts
+## <div name='gc_box_posts'>gc_box_posts</div>
 
 gc_box_posts is a PHP (shortcode) function and CSS, that lists posts in two formats.  The formats are as follows:
 - rectangle: rectangular image with post title in white field,
@@ -514,7 +514,7 @@ or
 </div>
 ```
 
-## gc_posts_slider
+## <div name='gc_posts_slider'>gc_posts_slider</div>
 
 [gc_posts_slider] returns the HTML code for a GC animate a slider.  The
 posts displayed can be a category, tag or custom post type.
@@ -550,7 +550,8 @@ Such that:
 - orderby:      order by option (default is 'date'),
 - order:        order direction option DESC/ASC (default is 'DESC')
 
-## gc_year
+
+## <div name='gc_year'>gc_year</div>
 
 gc_get_season is a PHP (shortcode) function that returns the current year.
 
