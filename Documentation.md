@@ -558,3 +558,12 @@ gc_get_season is a PHP (shortcode) function that returns the current year.
 The following is an example of the shortcode:
 
 `[gc_year]`
+
+
+## gc-is-mega-sub-menu
+
+Mega-menu is a menu that expands across the page (not so much down the page).  The mega-menu is a possible solution of a long menu dropdown or navigating sub-sub-menus.
+
+Unfortunately, menu CSS varies greatly from theme to theme, so I have coded 2 pure CSS solutions to create mega-menu dropdowns for the 2020 and 2022 themes.  Also, I give no guarantee that when all is done this will work.  For example, I don't think the 2022 mega-menu CSS will work if the menu is aligned right.  For detail instruction click the following link:
+
+[GC Mega-Menu Documentation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Mega-Menu-Documentation)
