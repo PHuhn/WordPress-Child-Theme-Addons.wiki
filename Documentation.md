@@ -16,6 +16,7 @@ The addons are as follows:
 - [gc_box_posts](#gc_box_posts) (shortcode and CSS)
 - [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
 - [gc_year](#gc_year) (shortcode)
+- [gc-is-mega-sub-menu](#gc-is-mega-sub-menu) (CSS)
 
 ## gc_get_season
 
