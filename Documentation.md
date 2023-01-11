@@ -16,7 +16,7 @@ The addons are as follows:
 - [gc_box_posts](#gc_box_posts) (shortcode and CSS)
 - [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
 - [gc_year](#gc_year) (shortcode)
-- [gc-is-mega-sub-menu](#gc-is-mega-sub-menu) (CSS)
+- [GC Mega-menu .gc-is-mega-sub-menu](#gc-is-mega-sub-menu) (CSS)
 
 ## gc_get_season
 
@@ -562,7 +562,7 @@ The following is an example of the shortcode:
 `[gc_year]`
 
 
-## gc-is-mega-sub-menu
+## <div name='gc-is-mega-sub-menu'>GC Mega-menu .gc-is-mega-sub-menu</div>
 
 Mega-menu is a menu that expands across the page (not so much down the page).  The mega-menu is a possible solution of a long menu dropdown or navigating sub-sub-menus.
 
