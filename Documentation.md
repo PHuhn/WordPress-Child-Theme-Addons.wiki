@@ -4,14 +4,14 @@ This is a template for a WordPress child theme with a few custom addons.
 
 The addons are as follows:
 - gc_get_season (PHP function)
-- gc-fade animation (js and CSS)
-- gc_counter animation (shortcode, js and CSS)
+- [gc-fade animation](#gc-fade) (js and CSS)
+- [gc_counter animation](#gc_counter) (shortcode, js and CSS)
 - [gc_marquee animation](#gc_marquee) (shortcode, js and CSS)
-- gc_type_writer animation (shortcode, js and CSS)
+- [gc_type_writer animation](#gc_type_writer) (shortcode, js and CSS)
 - [gc_slider animation](#gc_slider) (shortcode, js and CSS)
-- gc_image_item animation (shortcode, js and CSS)
-- gc_slider_item animation (shortcode, js and CSS)
-- gc_slider and gc_image_item
+- [gc_image_item animation](#gc_image_item) (shortcode, js and CSS)
+- gc_slider and gc_image_item example
+- [gc_slider_item animation](#gc_slider_item) (shortcode, js and CSS)
 - gc_slider and hand crafted content
 - [gc_box_posts](#gc_box_posts) (shortcode and CSS)
 - [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
@@ -85,7 +85,7 @@ body.fall   > div.header-footer-group { background-color: orangered; }
 /* */
 ```
 
-## gc-fade animation
+## <div name='gc-fade'>gc-fade animation</div>
 
 gc-fade animation is a combination of JavaScript and CSS.
 
@@ -130,7 +130,8 @@ This is an example of some HTML with gc-fade styling:
 
 `<p class="has-text-align-center gc-show-on-scroll gc-fade-up"><strong>Fade up</strong></p>`
 
-## gc_counter animation
+
+## <div name='gc_counter'>gc_counter animation</div>
 
 gc_counter animation is combination of PHP (shortcode), Javascript and CSS.  The gc_counter shortcode only creates the spinning counter.  The gc_counter shortcode does not involve the database.
 
@@ -178,7 +179,7 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
-## gc_type_writer animation
+## <div name='gc_type_writer'>gc_type_writer animation</div>
 
 gc_type_writer animation is a combination of PHP (shortcode), Javascript and CSS. gc_type_writer displays text a letter or word at a time.
 
@@ -247,7 +248,7 @@ Your content here...
 </div>
 ```
 
-## gc_image_item
+## <div name='gc_image_item'>gc_image_item</div>
 
 [gc_image_item] is used with the [gc_slider] shortcode.  This displays an image on one half of the screen and the title on the other half.  Both the image and the title slide in on the **'image_side'**.  The animation is done by CSS @keyframes.  Added four new animations for this feature as follow:
 
@@ -354,7 +355,7 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
-## gc_slider_item
+## <div name='gc_slider_item'>gc_slider_item</div>
 
 [gc_slider_item] is used with the [gc_slider] shortcode.  
 This shortcode wrappers content.  [gc_slider_item] is a two part shortcode as follows:
