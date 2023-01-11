@@ -16,7 +16,7 @@ The addons are as follows:
 - [gc_box_posts](#gc_box_posts) (shortcode and CSS)
 - [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
 - [gc_year](#gc_year) (shortcode)
-- [GC Mega-menu .gc-is-mega-sub-menu](#gc-is-mega-sub-menu) (CSS)
+- [GC Mega-Menu .gc-is-mega-sub-menu Documentation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Mega-Menu-Documentation)
 
 ## gc_get_season
 
