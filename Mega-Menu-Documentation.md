@@ -13,7 +13,7 @@ Two things need to happen to be able to use this feature:
 
 Solution #1
 
-Go to the assets folder in the child theme and copy and paste the appropriate **mega-menu-(year).css** CSS into the bottom of the main child theme **style.css**.
+Go to the assets/css folder in the child theme and copy and paste the appropriate **mega-menu-(year).css** CSS into the bottom of the main child theme **style.css**.
 
 Solution #2
 
@@ -29,7 +29,7 @@ In the child theme's **functions.php** file, find the following code at the top 
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_external_styles' );
 function theme_enqueue_external_styles() {
 	wp_register_style( 'mega-menu-css', get_stylesheet_directory_uri() .
-		'/assets/mega-menu-2020.css' );
+		'/assets/css/mega-menu-2020.css' );
 	wp_enqueue_style( 'mega-menu-css' );
 }
 */
@@ -46,18 +46,18 @@ and uncomment the code  as follows:
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_external_styles' );
 function theme_enqueue_external_styles() {
 	wp_register_style( 'mega-menu-css', get_stylesheet_directory_uri() .
-		'/assets/mega-menu-2022.css' );
+		'/assets/css/mega-menu-2022.css' );
 	wp_enqueue_style( 'mega-menu-css' );
 }
 ```
 
 ADDITIONALLY! you must select which mega-menu year CSS file to use
 
-`		'/assets/mega-menu-2020.css' );`
+`		'/assets/css/mega-menu-2020.css' );`
 
 or
 
-`		'/assets/mega-menu-2022.css' );`
+`		'/assets/css/mega-menu-2022.css' );`
 
 Note the difference in the year.
 
