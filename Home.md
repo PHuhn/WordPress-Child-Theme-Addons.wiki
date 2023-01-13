@@ -14,6 +14,7 @@ The addons are as follows:
 - gc_box_posts (shortcode and CSS)
 - gc_posts_slider animation (shortcode, js and CSS)
 - gc_year (shortcode)
+- GC Mega-Menu .gc-is-mega-sub-menu
 
 ## [Installation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Installation)
 
