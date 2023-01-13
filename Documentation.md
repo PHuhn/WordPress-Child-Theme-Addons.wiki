@@ -10,9 +10,9 @@ The addons are as follows:
 - [gc_type_writer animation](#gc_type_writer) (shortcode, js and CSS)
 - [gc_slider animation](#gc_slider) (shortcode, js and CSS)
 - [gc_image_item animation](#gc_image_item) (shortcode, js and CSS)
-- gc_slider and gc_image_item example
+- [gc_slider and gc_image_item](#gc_slider-gc_image_item) example
 - [gc_slider_item animation](#gc_slider_item) (shortcode, js and CSS)
-- gc_slider and hand crafted content
+- [gc_slider - hand crafted content](#gc_slider-hand-crafted)
 - [gc_box_posts](#gc_box_posts) (shortcode and CSS)
 - [gc_posts_slider animation](#gc_posts_slider) (shortcode, js and CSS)
 - [gc_year](#gc_year) (shortcode)
@@ -289,7 +289,7 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
-## gc_slider and gc_image_item
+## <div name='gc_slider-gc_image_item'>gc_slider and gc_image_item example</div>
 
 Combine the [gc_slider] with the [gc_image_item] to create an image slider.
 
@@ -399,7 +399,8 @@ The above example of shortcode is rendered as follows:
 </div>
 ```
 
-## gc_slider and hand crafted content
+
+## <div name='gc_slider-hand-crafted'>gc_slider - hand crafted content</div>
 
 The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with class of **gc-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
 
