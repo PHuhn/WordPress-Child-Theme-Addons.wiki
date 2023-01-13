@@ -1,4 +1,4 @@
-# gc-is-mega-sub-menu
+# Mega Menu Documentation - .gc-is-mega-sub-menu
 
 Mega-menu is a menu that expands across the page (not so much down the page).  The mega-menu is a possible solution of a long menu dropdown or navigating sub-sub-menus.
 
