@@ -22,6 +22,8 @@ The addons are as follows:
 
 ## [Demonstration Setup](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Demonstration)
 
+## [GC Mega-Menu .gc-is-mega-sub-menu Documentation](https://github.com/PHuhn/WordPress-Child-Theme-Addons/wiki/Mega-Menu-Documentation)
+
 
 ***
 
