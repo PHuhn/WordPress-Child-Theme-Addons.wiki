@@ -26,7 +26,7 @@ gc_get_season is a PHP function that returns the following possible string value
 - autumn
 - winter
 
-One use is this function can be used to inject a season into the page's class.  For example, say in twenty-twenty theme copy header.php into child theme and change the following from:
+One use is that this function can be used to inject a season into the page's class.  For example, say in twenty-twenty theme copy header.php into child theme and change the following from:
 
 `<body <?php body_class(); ?>>`
 
@@ -133,7 +133,7 @@ This is an example of some HTML with gc-fade styling:
 
 ## <div name='gc_counter'>gc_counter animation</div>
 
-gc_counter animation is combination of PHP (shortcode), Javascript and CSS.  The gc_counter shortcode only creates the spinning counter.  The gc_counter shortcode does not involve the database.
+gc_counter animation is a combination of PHP (shortcode), Javascript and CSS.  The gc_counter shortcode only creates the spinning counter.  The gc_counter shortcode does not involve the database.
 
 The following is an example of the shortcode:
 
@@ -185,15 +185,15 @@ gc_type_writer animation is a combination of PHP (shortcode), Javascript and CSS
 
 The following are examples of the shortcode:
 
-`[gc_type_writer id="tw-1" text="Short type writer text!" type="letter" milli-sec="60" bg-color="black" text-color="#dddddd" text-tag="h3" weight="bold"]`
+`[gc_type_writer id="tw-1" text="Short typewriter text!" type="letter" milli-sec="60" bg-color="black" text-color="#dddddd" text-tag="h3" weight="bold"]`
 
 or:
 
-`[gc_type_writer id="tw-2" text="Short type writer text!" type="word" milli-sec="450" bg-color="darkgray" text-color="red" text-tag="p" weight="bold"]`
+`[gc_type_writer id="tw-2" text="Short typewriter text!" type="word" milli-sec="450" bg-color="darkgray" text-color="red" text-tag="p" weight="bold"]`
 
 The arguments are as follows:
 - id:         (not require) assigns an id for the tag (id value must be unique on the page),
-- text:       (required) text for the type writer,
+- text:       (required) text for the typewriter,
 - type:       (default is letter) options of letter/word,
 - milli-sec:  (default 50 or 1/20 seconds) # of milliseconds between typing,
 - bg-color:   (system default) background color applied to the tag,
@@ -201,23 +201,21 @@ The arguments are as follows:
 - text-tag:   (default is p) HTML tag value,
 - weight:     (defaults to none) font-weight style applied to the tag.
 
-`<h3 id="tw-1" class="gc-show-once-on-scroll gc-type-writer" data-millisec="60" style="background-color: black;color: #dddddd;font-weight: bold;">Short type writer text! </h3>`
+`<h3 id="tw-1" class="gc-show-once-on-scroll gc-type-writer" data-millisec="60" style="background-color: black;color: #dddddd;font-weight: bold;">Short typewriter text! </h3>`
 
 or:
 
-`<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short type writer text! </p>`
+`<p id="tw-2" class="gc-show-once-on-scroll gc-word-writer" data-millisec="450" style="background-color: darkgray;color: red;font-weight: bold;">Short typewriter text! </p>`
 
 ## <div name='gc_slider'>gc_slider animation</div>
 
 [gc_slider] returns the HTML code for an animated GC slider.
-[gc_slider] is a two part shortcode as follows [gc_slider]content[/gc_slider].  The content is imbedded and should be another list of shortcodes.  Also see the [gc_image_item] shortcode.
-This is a wrapper for another shortcodes or content.  It renders a
-collection of items, all set to display: none (i.e. hidden).
-The JavaScript loops through allow each one to display the item.
+[gc_slider] is a two part shortcode as follows [gc_slider]content[/gc_slider].  The content is embedded and should be another list of shortcodes.  Also see the [gc_image_item] shortcode.
+This is a wrapper for other shortcodes or content.  It renders a collection of items, all set to display: none (i.e. hidden).  The JavaScript loops through the items and and hides the previous and unhide the current item.
 
 **Note:**
 
-That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the imbedded content, try using a `<br/>` instead (removing the space).
+That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the embedded content, try using a `<br/>` instead (removing the space).
 
 [gc_slider] shortcode example:
 
@@ -259,7 +257,7 @@ Your content here...
 
 **Note:**
 
-That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the imbedded content, try using a `<br/>` instead (removing the space).
+That [gc_slider] will remove `<br />` from the output.  If you want to use a **br** in the embedded content, try using a `<br/>` instead (removing the space).
 
 Example:
 
@@ -402,7 +400,7 @@ The above example of shortcode is rendered as follows:
 
 ## <div name='gc_slider-hand-crafted'>gc_slider - hand crafted content</div>
 
-The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with class of **gc-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
+The [gc_slider] can also be used with hand crafted HTML content.  The key is to have slider items with the class of **gc-slider-item**.  For accessibility, I suggest the slider item to have a role of **listitem**. The following has two written content areas flying in from either direction.
 
 ```
 [gc_slider id='ts-1' type='list' aria_label='Two projects' milli_sec='6000' bg_color='#eeeeee' text_color='navy']
@@ -492,10 +490,10 @@ or
 The arguments are as follows:
 - format:        (default is rectangle) rectangle or circle,
 - post_type:     (default to none) a custom post type,
-- category_slug: (default to none) a post category slug or comma seperated slugs, if blank the latest posts,
-- tag_slug:      (default to none) a post tag slug or comma seperated slugs, if blank then see category_slug
+- category_slug: (default to none) a post category slug or comma separated slugs, if blank the latest posts,
+- tag_slug:      (default to none) a post tag slug or comma separated slugs, if blank then see category_slug
 - posts_per_row: (default is 5) the number of posts displayed in a row,
-- showposts:     (default is 5) the number of posts to displayed.
+- showposts:     (default is 5) the number of posts to display.
 
 The shortcode is rendered as follows:
 
@@ -545,8 +543,8 @@ Such that:
   - fade-up
   - fade-down
 - post_type:    a custom post type (default to none),
-- category_slug: a post category slug or comma seperated slugs (default is none), if blank the latest posts
-- tag_slug:     a post tag slug or comma seperated slugs (default is none), if blank then see category_slug
+- category_slug: a post category slug or comma separated slugs (default is none), if blank the latest posts
+- tag_slug:     a post tag slug or comma separated slugs (default is none), if blank then see category_slug
 - show_posts:   the number of posts to displayed (the default is 5),
 - show_date:    include the date, option true/false (default is true),
 - show_author:  include the author, option true/false (default is true),
